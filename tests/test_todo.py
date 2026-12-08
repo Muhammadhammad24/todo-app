@@ -1,6 +1,6 @@
 import pytest
 
-from todo_app.core import TodoList
+from todo.core import TodoList
 
 
 def test_add_task_returns_id():
@@ -18,7 +18,7 @@ def test_empty_title_is_rejected():
 def test_mark_done():
     todo = TodoList()
     todo.add_task("Buy milk")
-    todo.mark_done(1)
+    todo.complete_task(...)
     assert todo.list_tasks(only_open=True) == []
 
 

@@ -31,3 +31,6 @@ class TodoList:
             return 0.0
         done = np.array([i["done"] for i in self._items], dtype=float)
         return float(np.round(done.mean(), 2))
+
+    def mark_done(self, param):
+        pass
