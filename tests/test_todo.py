@@ -25,12 +25,12 @@ def test_mark_done():
 def test_mark_done_unknown_id():
     todo = TodoList()
     with pytest.raises(KeyError):
-        todo.mark_done(99)
+        todo.complete_task(99)
 
 
 def test_completion_rate():
     todo = TodoList()
     todo.add_task("Buy milk")
     todo.add_task("Call mom")
-    todo.mark_done(1)
+    todo.complete_task(1)
     assert todo.completion_rate() == 0.5
