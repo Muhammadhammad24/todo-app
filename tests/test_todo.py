@@ -18,7 +18,7 @@ def test_empty_title_is_rejected():
 def test_mark_done():
     todo = TodoList()
     todo.add_task("Buy milk")
-    todo.complete_task(...)
+    todo.complete_task(1)
     assert todo.list_tasks(only_open=True) == []
 
 

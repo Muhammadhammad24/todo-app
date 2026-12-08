@@ -14,7 +14,7 @@ class TodoList:
         self._items.append({"id": task_id, "title": title.strip(), "done": False})
         return task_id
 
-    def complete_task(self, task_id):
+    def complete_task(self, task_id: object) -> bool:
         for item in self._items:
             if item["id"] == task_id:
                 item["done"] = True
@@ -32,5 +32,3 @@ class TodoList:
         done = np.array([i["done"] for i in self._items], dtype=float)
         return float(np.round(done.mean(), 2))
 
-    def mark_done(self, param):
-        pass
